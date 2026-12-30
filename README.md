@@ -10,7 +10,7 @@
 </div>
 
 <div align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1400&color=4FB383&center=true&vCenter=true&width=640&lines=Local-first+developer+tools;ApiSheet+%E2%80%94+API+%E2%86%92+Excel;ExcelKit+%E2%80%94+Excel+batch+workbench;Keep+your+data+on+your+machine" alt="Typing SVG" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1400&color=4FB383&center=true&vCenter=true&width=640&lines=Local-first+developer+tools;ApiSheet+%E2%80%94+API+%E2%86%92+Excel;ExcelKit+%E2%80%94+Excel+batch+workbench;Keep+your+data+on+your+machine" alt="Typing SVG" />
 </div>
 
 ---
