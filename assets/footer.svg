@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-label="Keep data local, keep things simple">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#07120c"/>
+      <stop offset="50%" stop-color="#0e2419"/>
+      <stop offset="100%" stop-color="#07120c"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4fb383" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#7ee2b0" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#4fb383" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; }
+      .mono { font-family: "SF Mono", Menlo, Consolas, monospace; }
+      .glow { animation: glow 4s ease-in-out infinite; }
+      @keyframes glow { 0%,100% { opacity: 0.75; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1200" height="132" rx="18" fill="url(#fbg)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="130.5" rx="17.25" fill="none" stroke="#7ee2b0" stroke-opacity="0.2"/>
+  <rect x="200" y="28" width="800" height="1.5" fill="url(#line)"/>
+  <text class="sans glow" x="600" y="72" text-anchor="middle" font-size="21" font-weight="600" fill="#d7ece0">把数据留在本机，把时间留给正事。</text>
+  <text x="600" y="101" text-anchor="middle" class="mono" font-size="11.5" letter-spacing="1.6" fill="#6f9380">THANKS FOR STOPPING BY · TECHEDEN</text>
+</svg>
