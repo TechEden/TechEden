@@ -10,7 +10,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1400&color=4FB383&center=true&vCenter=true&width=640&lines=Local-first+developer+tools;ApiSheet+1.8+%E2%80%94+API+%E2%86%92+Excel;4+themes+%C2%B7+Local-first;ExcelKit+%E2%80%94+Excel+batch+workbench;Keep+your+data+on+your+machine" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1400&color=4FB383&center=true&vCenter=true&width=640&lines=Local-first+developer+tools;ApiSheet+1.9+%E2%80%94+API+%E2%86%92+Excel;HTML+table+paging+%C2%B7+Saved+plans;4+themes+%C2%B7+Local-first;ExcelKit+%E2%80%94+Excel+batch+workbench;Keep+your+data+on+your+machine" alt="Typing SVG" />
 </div>
 
 ---
@@ -20,7 +20,7 @@
 我喜欢把日常里重复、琐碎的事，做成**本地运行、打开就能用**的小工具。  
 做的东西大多围绕三个词：**本地优先** · **数据效率** · **少打扰**。
 
-- 🔭 最近在做：[**ApiSheet**](https://github.com/TechEden/apisheet)（网页接口 → 表格，v1.8.0 已支持 iframe / 屏蔽接口 / 每页数量重放 / 4 套配色）和 [**ExcelKit**](https://github.com/TechEden/ExcelKit)（本地 Excel 批处理工作台）
+- 🔭 最近在做：[**ApiSheet**](https://github.com/TechEden/apisheet)（网页接口 → 表格，v1.9.0 起 **HTML 表格与混合响应也能翻页抓取**，新增自动重试 / 跳过失败页与**抓取方案记忆**）和 [**ExcelKit**](https://github.com/TechEden/ExcelKit)（本地 Excel 批处理工作台）
 - 🧩 常用工具：Python · Flask · openpyxl · JavaScript · Chrome Extension MV3 · HTML / CSS
 - 💡 小原则：数据留在本机，能离线就不联网；工具应该帮人少做重复劳动
 - 📫 欢迎在项目 Issue 里交流，或者给我点个 Star ⭐
@@ -37,9 +37,9 @@
       </a>
       <h3 align="center">ApiSheet</h3>
       <p align="center"><b>接口数据，一键成表</b></p>
-      <p>开源、纯本地的 Chrome / Edge 扩展：自动捕获网页接口（JSON / HTML 表格 / HTML+JSON 混合响应，支持 iframe），勾选字段导出美化 Excel / CSV；可屏蔽轮询接口、修改每页数量重新发包、翻页合并、导出 HAR，一键复制 Python / cURL / fetch 代码（默认脱敏）。</p>
+      <p>开源、纯本地的 Chrome / Edge 扩展：自动捕获网页接口（JSON / HTML 表格 / HTML+JSON 混合响应，支持 iframe），勾选字段导出美化 Excel / CSV；<b>HTML 表格与混合响应也能翻页抓取</b>，可调页间隔、失败自动重试并跳过、整页签名判重；<b>抓取方案与行筛选按接口记忆</b>，一键重抓并导出；支持屏蔽轮询接口、修改每页数量重新发包、HAR 导入导出、复制 Python / cURL / fetch 代码（默认脱敏）。</p>
       <p>
-        <img src="https://img.shields.io/badge/Release-v1.8.0-1c7c55?style=flat-square" />
+        <img src="https://img.shields.io/github/v/release/TechEden/apisheet?label=Release&style=flat-square&color=1c7c55" alt="Release" />
         <img src="https://img.shields.io/badge/Manifest-V3-1c7c55?style=flat-square&logo=googlechrome&logoColor=white" />
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
         <img src="https://img.shields.io/badge/License-MIT-1c7c55?style=flat-square" />
