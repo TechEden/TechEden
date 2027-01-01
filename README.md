@@ -33,7 +33,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/TechEden/apisheet">
-        <img src="https://raw.githubusercontent.com/TechEden/apisheet/main/docs/screenshot-popup.png" alt="ApiSheet 预览" width="100%" />
+        <img src="https://raw.githubusercontent.com/TechEden/apisheet/main/docs/screenshot-replay.png" alt="ApiSheet 翻页抓取" width="100%" />
       </a>
       <h3 align="center">ApiSheet</h3>
       <p align="center"><b>接口数据，一键成表</b></p>
