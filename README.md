@@ -10,7 +10,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1400&color=4FB383&center=true&vCenter=true&width=640&lines=Local-first+developer+tools;ApiSheet+1.15+%E2%80%94+API+%E2%86%92+Excel;Batch+replay+%26+JSON+flatten;Mobile+blue+%C2%B7+Local-first;ExcelKit+%E2%80%94+Excel+batch+workbench;Keep+your+data+on+your+machine" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1400&color=4FB383&center=true&vCenter=true&width=640&lines=Local-first+developer+tools;ApiSheet+1.16+%E2%80%94+API+%E2%86%92+Excel;Table+import+%C2%B7+Batch+replay;JSON+flatten+%26+Mobile+blue;Mobile+blue+%C2%B7+Local-first;ExcelKit+%E2%80%94+Excel+batch+workbench;Keep+your+data+on+your+machine" alt="Typing SVG" />
 </div>
 
 ---
@@ -20,7 +20,7 @@
 我喜欢把日常里重复、琐碎的事，做成**本地运行、打开就能用**的小工具。  
 做的东西大多围绕三个词：**本地优先** · **数据效率** · **少打扰**。
 
-- 🔭 最近在做：[**ApiSheet**](https://github.com/TechEden/apisheet)（网页接口 → 表格，v1.15.0 起**改参数重发**支持一次改多个参数 + 批量值循环查询合并、主表 **JSON 全部展开**、JSON 单元格下钻，默认配色改为**移动蓝**）和 [**ExcelKit**](https://github.com/TechEden/ExcelKit)（本地 Excel 批处理工作台）
+- 🔭 最近在做：[**ApiSheet**](https://github.com/TechEden/apisheet)（网页接口 → 表格，v1.16.0 起**改参数重发**支持**从表格批量导入查询条件**（粘贴 Excel 区域 / .xlsx / .csv，每行一组条件逐行查询并合并）＋一次改多个参数、批量值循环查询、主表 **JSON 全部展开**、JSON 单元格下钻，默认配色**移动蓝**）和 [**ExcelKit**](https://github.com/TechEden/ExcelKit)（本地 Excel 批处理工作台）
 - 🧩 常用工具：Python · Flask · openpyxl · JavaScript · Chrome Extension MV3 · HTML / CSS
 - 💡 小原则：数据留在本机，能离线就不联网；工具应该帮人少做重复劳动
 - 📫 欢迎在项目 Issue 里交流，或者给我点个 Star ⭐
