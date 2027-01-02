@@ -10,7 +10,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/tagline.svg" alt="ApiSheet v1.16.0 — API → Excel" width="860" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1400&color=4FB383&center=true&vCenter=true&width=640&lines=Local-first+developer+tools;ApiSheet+1.16+%E2%80%94+API+%E2%86%92+Excel;Table+import+%C2%B7+Site+tags+%C2%B7+Column+filters;Result+search+%26+Drag+layout;JSON+flatten+%C2%B7+Local-first;ExcelKit+%E2%80%94+Excel+batch+workbench;Keep+your+data+on+your+machine" alt="Typing SVG" />
 </div>
 
 ---
