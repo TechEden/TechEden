@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="84" viewBox="0 0 860 84" role="img" aria-label="ApiSheet v1.16.0 — API to Excel">
+  <defs>
+    <linearGradient id="tbg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#07120c"/>
+      <stop offset="50%" stop-color="#0e2419"/>
+      <stop offset="100%" stop-color="#07120c"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="0.75" y="0.75" width="858.5" height="82.5" rx="16" fill="url(#tbg)" stroke="#7ee2b0" stroke-opacity="0.22"/>
+  <text x="430" y="35" text-anchor="middle" class="mono" font-size="19" font-weight="600" fill="#7ee2b0">ApiSheet v1.16.0 — API → Excel</text>
+  <text x="430" y="60" text-anchor="middle" class="mono" font-size="12.5" letter-spacing="0.6" fill="#8fbfa7">table import · site tags · column filters · dedupe · result search · drag layout</text>
+</svg>
